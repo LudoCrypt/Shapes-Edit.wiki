@@ -10,7 +10,7 @@ Here is just commands.
 * **subtract_layer**- Subtracts a shape.
 * **intersect_layer**- Intersects a shape.
 * **exclude_layer**- Excludes a shape.
-* **dilate_layer**/ **scale_layer **- Scales the shape based on X, Y, and Z scales
+* **dilate_layer** / **scale_layer**- Scales the shape based on X, Y, and Z scales
 * **rotate_degrees_layer**- Rotates a shape based on X, Y, and Z rotations in degrees (0-360) format.
 * **rotate_layer**- Rotates a shape in Quaternation format.
 * **bend_layer**- Bends a shape based on how much to bend in degrees format, how tall it is, and what Axis to bend on.
