@@ -30,7 +30,7 @@ Here is just commands.
 
 * **simple**- Fills in each valid position with a block.
 * **random_simple**- Simple, but only with a certain chance to place a block.
-* **list **- Fills in each valid position with random block from a list. List format is a number for how big the list is, then the corresponding blocks.
+* **list**- Fills in each valid position with random block from a list. List format is a number for how big the list is, then the corresponding blocks.
 
 There are many shapes builtin in**to the game**.
 
